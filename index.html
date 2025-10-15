@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>chri's ride 
+  Login</title>
+    <style>
+        /* --- FUTURISTIC LOGIN CSS --- */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+        :root {
+            --primary-color: #00bcd4; /* Cyan/Teal for futuristic feel */
+            --secondary-color: #4CAF50; 
+            --dark-bg: #1e1e1e; /* Dark theme */
+            --card-bg: #2b2b2b;
+            --text-color: #e0e0e0;
+            --border-radius: 8px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--dark-bg);
+            color: var(--text-color);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .login-container {
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: var(--border-radius);
+            box-shadow: 0 0 30px rgba(0, 188, 212, 0.4); /* Glowing effect */
+            max-width: 400px;
+            width: 100%;
+            text-align: center;
+            border: 1px solid var(--primary-color);
+        }
+
+        h1 {
+            color: var(--primary-color);
+            margin-bottom: 30px;
+            font-weight: 700;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 400;
+            color: var(--primary-color);
+        }
+
+        input[type="email"],
+        input[type="password"],
+        input[type="text"] {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid var(--primary-color);
+            border-radius: var(--border-radius);
+            font-size: 1em;
+            background-color: #333;
+            color: var(--text-color);
+            transition: all 0.3s;
+        }
+
+        input:focus {
+            outline: none;
+            box-shadow: 0 0 10px rgba(0, 188, 212, 0.6);
+        }
+
+        .btn-action {
+            width: 100%;
+            padding: 14px;
+            background-color: var(--primary-color);
+            color: var(--dark-bg);
+            border: none;
+            border-radius: var(--border-radius);
+            font-size: 1.1em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.3s, transform 0.1s;
+        }
+
+        .btn-action:hover {
+            background-color: #00e5ff;
+        }
+        
+        .toggle-link {
+            display: block;
+            margin-top: 15px;
+            color: var(--primary-color);
+            cursor: pointer;
+            font-size: 0.9em;
+        }
+        
+        #signUpForm {
+            display: none; /* Hide sign up form initially */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="login-container">
+        <h1 id="formTitle">Sign In to FutureRide 🚀</h1>
+
+        <form id="signInForm">
+            <div class="form-group">
+                <label for="loginEmail">Email</label>
+                <input type="email" id="loginEmail" required placeholder="parent@guardian.com">
+            </div>
+            <div class="form-group">
+                <label for="loginPassword">Password</label>
+                <input type="password" id="loginPassword" required placeholder="********">
+            </div>
+            <button type="submit" class="btn-action">Sign In</button>
+            <p class="toggle-link" onclick="toggleForm()">New User? Sign Up</p>
+        </form>
+
+        <form id="signUpForm">
+             <div class="form-group">
+                <label for="signUpName">Full Name</label>
+                <input type="text" id="signUpName" required placeholder="Parent/Guardian Name">
+            </div>
+            <div class="form-group">
+                <label for="signUpEmail">Email</label>
+                <input type="email" id="signUpEmail" required placeholder="parent@guardian.com">
+            </div>
+            <div class="form-group">
+                <label for="signUpPassword">Password</label>
+                <input type="password" id="signUpPassword" required placeholder="Create a password">
+            </div>
+            <button type="submit" class="btn-action">Sign Up</button>
+            <p class="toggle-link" onclick="toggleForm()">Already have an account? Sign In</p>
+        </form>
+    </div>
+
+    <script>
+        function toggleForm() {
+            const signIn = document.getElementById('signInForm');
+            const signUp = document.getElementById('signUpForm');
+            const title = document.getElementById('formTitle');
+
+            if (signIn.style.display === 'none') {
+                signIn.style.display = 'block';
+                signUp.style.display = 'none';
+                title.textContent = 'Sign In to FutureRide 🚀';
+            } else {
+                signIn.style.display = 'none';
+                signUp.style.display = 'block';
+                title.textContent = 'Create a FutureRide Account ✨';
+            }
+        }
+
+        document.getElementById('signInForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            // Simulate successful login
+            alert('Login successful! Welcome back.');
+            window.location.href = 'index.html';
+        });
+
+        document.getElementById('signUpForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            // Simulate successful sign up
+            alert('Account created! Please sign in.');
+            toggleForm();
+        });
+    </script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Child Transport Booking</title>
+    <style>
+        /* CSS STYLES (Kept the same for consistency) */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+        :root {
+            --primary-color: #007bff; 
+            --secondary-color: #4CAF50; 
+            --danger-color: #dc3545;
+            --light-bg: #f8f9fa;
+            --card-bg: #ffffff;
+            --text-color: #343a40;
+            --border-radius: 10px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--light-bg);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .booking-container {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: var(--border-radius);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+            max-width: 600px;
+            width: 100%;
+        }
+
+        h1 {
+            color: var(--primary-color);
+            text-align: center;
+            margin-bottom: 25px;
+            font-weight: 700;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 600;
+            font-size: 0.95em;
+        }
+
+        input[type="text"],
+        input[type="number"],
+        select {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ced4da;
+            border-radius: var(--border-radius);
+            font-size: 1em;
+            transition: all 0.3s ease;
+            appearance: none;
+            background-color: #f7fff7;
+            border-color: var(--secondary-color);
+            color: var(--text-color);
+        }
+
+        select {
+            background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16"><path fill="%234CAF50" d="M14 4l-6 6-6-6h12z"/></svg>');
+            background-repeat: no-repeat;
+            background-position: right 10px center;
+            padding-right: 30px;
+        }
+
+        input:focus, select:focus {
+            border-color: var(--primary-color);
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.15);
+        }
+
+        .btn-book {
+            width: 100%;
+            padding: 14px;
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            border-radius: var(--border-radius);
+            font-size: 1.15em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.1s ease;
+            margin-top: 20px;
+        }
+
+        .btn-book:hover {
+            background-color: #0056b3;
+        }
+        
+        .btn-book:active {
+            background-color: #004085;
+            transform: scale(0.99);
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        .child-info-group {
+            border: 1px solid #e0e0e0;
+            padding: 20px;
+            border-radius: var(--border-radius);
+            margin-bottom: 20px;
+            background-color: #fff;
+        }
+        
+        .child-info-group h3 {
+            margin-top: 0;
+            margin-bottom: 15px;
+            color: var(--primary-color);
+            font-weight: 600;
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 8px;
+        }
+
+        /* --- DRIVER MODAL STYLES --- */
+        .modal {
+            display: none; 
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.7); 
+            padding-top: 60px;
+        }
+
+        .modal-content {
+            background-color: var(--card-bg);
+            margin: 5% auto; 
+            padding: 30px;
+            border-radius: var(--border-radius);
+            width: 90%; 
+            max-width: 500px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.8);
+            text-align: center;
+            animation: fadeInScale 0.3s;
+        }
+        
+        .driver-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .driver-option {
+            border: 2px solid var(--light-bg);
+            padding: 15px;
+            border-radius: var(--border-radius);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background-color: #fff;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-align: left;
+        }
+        
+        .driver-option:hover {
+            border-color: var(--primary-color);
+            box-shadow: 0 0 10px rgba(0, 123, 255, 0.2);
+        }
+        
+        .driver-option.selected {
+            border-color: var(--secondary-color);
+            background-color: #f7fff7;
+        }
+
+        .driver-details {
+            flex-grow: 1;
+            padding-left: 15px;
+        }
+        
+        .driver-details h3 {
+            margin: 0;
+            color: var(--primary-color);
+            font-size: 1.1em;
+        }
+        
+        .driver-details p {
+            margin: 2px 0;
+            font-size: 0.9em;
+        }
+
+        .driver-details .phone-number {
+            font-weight: 700;
+            color: var(--secondary-color);
+        }
+
+        .driver-avatar-small {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--secondary-color);
+        }
+
+        .btn-confirm-choice {
+            width: 100%;
+            padding: 12px;
+            background-color: var(--secondary-color);
+            color: white;
+            border: none;
+            border-radius: var(--border-radius);
+            font-size: 1em;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="booking-container">
+        <h1>🚗 Professional Child Transport Service</h1>
+        <form id="bookingForm">
+            
+            <div class="child-info-group">
+                <h3>Child & Safety Details</h3>
+
+                <div class="form-group">
+                    <label for="childCount">Number of Children</label>
+                    <input type="number" id="childCount" required min="1" max="6" value="1">
+                </div>
+
+                <div class="form-group">
+                    <label for="carSeat">Car Seat Requirement</label>
+                    <select id="carSeat" required>
+                        <option value="">Select Option</option>
+                        <option value="none">None Required</option>
+                        <option value="booster">Booster Seat (4-8 years)</option>
+                        <option value="convertible">Convertible/Infant Seat (Under 4 years)</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="nanny">Need Nanny/Chaperone?</label>
+                    <select id="nanny" required>
+                        <option value="no">No, Parent/Guardian will meet driver</option>
+                        <option value="yes">Yes, require Nanny/Chaperone for the ride (+20% fee)</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="pickup">Pickup Location</label>
+                <input type="text" id="pickup" required placeholder="Enter full pickup address">
+            </div>
+
+            <div class="form-group">
+                <label for="dropoff">Drop-off Location</label>
+                <input type="text" id="dropoff" required placeholder="Enter full destination address">
+            </div>
+
+            <button type="submit" class="btn-book">Book Ride Now</button>
+            
+        </form>
+    </div>
+
+    <div id="driverModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeModal()">&times;</span>
+            
+            <h2>Choose Your Driver</h2>
+            <p style="margin-bottom: 20px; color: var(--primary-color);">Select a trusted driver below to proceed with confirmation.</p>
+            
+            <div id="driverList" class="driver-list">
+                </div>
+            
+            <button id="confirmChoiceBtn" class="btn-confirm-choice" disabled>Confirm Selected Driver</button>
+        </div>
+    </div>
+
+    <script>
+        // --- JAVASCRIPT LOGIC ---
+        const bookingForm = document.getElementById('bookingForm');
+        const driverModal = document.getElementById('driverModal');
+        const driverListDiv = document.getElementById('driverList');
+        const confirmChoiceBtn = document.getElementById('confirmChoiceBtn');
+        let selectedDriver = null;
+
+        // Simulated Available Drivers 
+        const DRIVERS = [
+            { id: 1, name: "Christina Andualem", phone: "+251963327362", rating: "4.9", image: "https://i.pravatar.cc/150?img=47", vehicle: { model: "Kia Sedona Minivan", image: "https://via.placeholder.com/300x150?text=Kia+Sedona", base_rate: 1.50 } },
+            { id: 2, name: "chris brown ", phone: "+25198765850", rating: "5.0", image: "https://i.pravatar.cc/150?img=12", vehicle: { model: "Honda Pilot SUV", image: "https://via.placeholder.com/300x150?text=Honda+Pilot", base_rate: 1.65 } },
+            { id: 3, name: "meseret awraris", phone: "+251911019398", rating: "4.8", image: "https://i.pravatar.cc/150?img=68", vehicle: { model: "Chrysler Pacifica Van", image: "https://via.placeholder.com/300x150?text=Pacifica+Van", base_rate: 1.45 } }
+        ];
+
+        let CAR_DATA = {};
+
+        function openModal() {
+            driverModal.style.display = 'block';
+        }
+
+        function closeModal() {
+            driverModal.style.display = 'none';
+        }
+        
+        function redirectToTracking() {
+            // Get selected options for the final page
+            const nannyOption = document.getElementById('nanny').value;
+            const childCount = document.getElementById('childCount').value;
+            
+            // Encode all necessary data, including payment options
+            const queryString = `?model=${encodeURIComponent(CAR_DATA.model)}&image=${encodeURIComponent(CAR_DATA.image)}&rate_usd=${CAR_DATA.base_rate}&nanny=${nannyOption}&children=${childCount}`;
+            
+            bookingForm.reset();
+            window.location.href = 'tracking.html' + queryString;
+        }
+
+        function handleDriverSelection(driverId) {
+            selectedDriver = DRIVERS.find(d => d.id === driverId);
+            
+            document.querySelectorAll('.driver-option').forEach(el => el.classList.remove('selected'));
+            document.getElementById(`driver-${driverId}`).classList.add('selected');
+            
+            confirmChoiceBtn.disabled = false;
+            confirmChoiceBtn.textContent = `Confirm Driver: ${selectedDriver.name.split(' ')[0]}`;
+        }
+
+        function renderDriverList() {
+            driverListDiv.innerHTML = '';
+            DRIVERS.forEach(driver => {
+                const option = document.createElement('div');
+                option.className = 'driver-option';
+                option.id = `driver-${driver.id}`;
+                option.onclick = () => handleDriverSelection(driver.id);
+                
+                option.innerHTML = `
+                    <img src="${driver.image}" alt="Driver Photo" class="driver-avatar-small">
+                    <div class="driver-details">
+                        <h3>${driver.name}</h3>
+                        <p>Rating: ⭐ ${driver.rating} | Vehicle: ${driver.vehicle.model}</p>
+                        <p class="phone-number">📞 ${driver.phone}</p>
+                    </div>
+                `;
+                driverListDiv.appendChild(option);
+            });
+        }
+        
+        bookingForm.addEventListener('submit', function(event) {
+            event.preventDefault();
+
+            if (bookingForm.checkValidity()) {
+                renderDriverList();
+                openModal();
+            } else {
+                alert('Please ensure all required fields are filled out correctly.');
+            }
+        });
+
+        confirmChoiceBtn.addEventListener('click', function() {
+            if (!selectedDriver) return;
+
+            CAR_DATA = selectedDriver.vehicle;
+
+            alert(`Confirming ride with ${selectedDriver.name.split(' ')[0]}. Processing booking...`);
+            
+            setTimeout(() => {
+                closeModal();
+                redirectToTracking();
+            }, 1500); 
+        });
+
+        window.onclick = function(event) {
+            if (event.target == driverModal) {
+                closeModal();
+            }
+        }
+    </script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FutureRide Tracking & Payment</title>
+    <style>
+        /* --- FUTURISTIC TRACKING CSS --- */
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+        :root {
+            --primary-color: #007bff; 
+            --secondary-color: #4CAF50; 
+            --dark-bg: #1e1e1e;
+            --card-bg: #2b2b2b;
+            --text-color: #e0e0e0;
+            --border-radius: 12px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--dark-bg);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .tracking-container {
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: var(--border-radius);
+            box-shadow: 0 0 30px rgba(0, 123, 255, 0.3);
+            max-width: 650px;
+            width: 100%;
+            text-align: center;
+        }
+
+        h1 {
+            color: var(--secondary-color);
+            margin-bottom: 5px;
+            font-weight: 700;
+        }
+        
+        .status-header {
+            color: var(--primary-color);
+            margin-bottom: 25px;
+        }
+
+        .map-container {
+            width: 100%;
+            height: 300px;
+            background: #001f3f; /* Deep blue map background */
+            border-radius: var(--border-radius);
+            margin-top: 25px;
+            margin-bottom: 30px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            color: #76e1ff; /* Light cyan map text */
+            box-shadow: inset 0 0 10px var(--primary-color);
+        }
+
+        .car-card {
+            background-color: #3b3b3b;
+            padding: 25px;
+            border-radius: var(--border-radius);
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        #carImage {
+            width: 90%;
+            max-width: 350px;
+            height: auto;
+            border-radius: 8px;
+            margin: 15px auto;
+            display: block;
+            border: 2px solid var(--primary-color);
+        }
+        
+        /* --- PAYMENT & RATING STYLES --- */
+        .payment-options {
+            background-color: #3b3b3b;
+            padding: 25px;
+            border-radius: var(--border-radius);
+            margin-top: 20px;
+            text-align: left;
+        }
+        
+        .rate-display {
+            font-size: 1.4em;
+            font-weight: 700;
+            color: var(--secondary-color);
+            margin: 10px 0 20px 0;
+            text-align: center;
+        }
+
+        .control-group {
+            margin-bottom: 15px;
+        }
+
+        .control-group label {
+            font-weight: 600;
+            color: var(--primary-color);
+            margin-right: 15px;
+        }
+
+        select {
+            padding: 8px;
+            border-radius: 5px;
+            background-color: #444;
+            color: var(--text-color);
+            border: 1px solid var(--primary-color);
+        }
+
+        .rating-section {
+            padding: 25px;
+            background-color: #3b3b3b;
+            border-radius: var(--border-radius);
+            margin-top: 30px;
+        }
+        
+        .stars {
+            font-size: 2em;
+            cursor: pointer;
+            color: #555;
+            transition: color 0.2s;
+        }
+        
+        .stars:hover, .stars.rated {
+            color: #ffc107; /* Yellow */
+        }
+    </style>
+</head>
+<body>
+
+    <div class="tracking-container">
+        <h1>✅ Ride Confirmed!</h1>
+        <p class="status-header">Driver is en route to your pickup location.</p>
+        
+        <div class="map-container">
+            <p style="font-size: 1.5em; font-weight: 700;">📍 Real-Time GPS Tracking Active</p>
+            <p style="font-size: 1.1em; margin-top: 10px;">Current ETA: **5 Minutes**</p>
+            <p style="font-size: 0.9em; margin-top: 5px;">*Simulated map of driver location.*</p>
+        </div>
+
+        <div class="car-card">
+            <h2 style="color: var(--primary-color);">Vehicle Details</h2>
+            <img id="carImage" src="" alt="Driver's Vehicle Photo">
+            <p style="font-size: 1.3em; font-weight: 600;">Model: <span id="carModel" style="color: var(--secondary-color);"></span></p>
+        </div>
+        
+        <div class="payment-options">
+            <h2 style="color: var(--primary-color); text-align: center;">Payment Structure</h2>
+            
+            <p class="rate-display">Base Rate: <span id="paymentRate"></span> per km</p>
+
+            <div class="control-group">
+                <label for="currencySelect">Currency:</label>
+                <select id="currencySelect">
+                    <option value="USD">USD ($)</option>
+                    <option value="ETB">ETB (Br)</option>
+                </select>
+                
+                <label for="paymentMethodSelect" style="margin-left: 20px;">Method:</label>
+                <select id="paymentMethodSelect">
+                    <option value="cash">Cash</option>
+                    <option value="mobile">Mobile Banking</option>
+                </select>
+            </div>
+            
+            <p style="font-size: 0.9em; color: #aaa; text-align: center; margin-top: 15px;">*Final price adjusted for distance, tolls, and nanny option.*</p>
+        </div>
+        
+        <div class="rating-section">
+            <h2 style="color: var(--primary-color);">Rate Your FutureRide App Experience</h2>
+            <p style="margin-bottom: 10px;">Help us stay futuristic! ⭐</p>
+            <div id="ratingStars">
+                <span class="stars" data-value="1">★</span>
+                <span class="stars" data-value="2">★</span>
+                <span class="stars" data-value="3">★</span>
+                <span class="stars" data-value="4">★</span>
+                <span class="stars" data-value="5">★</span>
+            </div>
+            <p id="ratingMessage" style="color: var(--secondary-color); margin-top: 15px; display: none;">Thank you for your 5-star rating!</p>
+        </div>
+        
+        <a href="login.html" style="display: block; margin-top: 30px; color: var(--primary-color); text-decoration: none;">&larr; Start New Session (Log Out)</a>
+    </div>
+
+    <script>
+        // JAVASCRIPT LOGIC for Tracking Page
+        document.addEventListener('DOMContentLoaded', function() {
+            // Get query parameters from the URL
+            const urlParams = new URLSearchParams(window.location.search);
+            
+            const model = urlParams.get('model');
+            const image = urlParams.get('image');
+            const rateUSD = parseFloat(urlParams.get('rate_usd')) || 1.50;
+            const nanny = urlParams.get('nanny') === 'yes';
+            const children = parseInt(urlParams.get('children')) || 1;
+            
+            // Fixed ETB conversion rate (Example)
+            const ETB_RATE = 55.0; 
+
+            // Update Vehicle Details
+            document.getElementById('carModel').textContent = decodeURIComponent(model);
+            document.getElementById('carImage').src = decodeURIComponent(image);
+
+            const rateSpan = document.getElementById('paymentRate');
+            const currencySelect = document.getElementById('currencySelect');
+
+            // Function to calculate and update rate display
+            function updateRateDisplay() {
+                let finalRate = rateUSD;
+                
+                // Add nanny fee
+                if (nanny) {
+                    finalRate *= 1.20; // +20%
+                }
+                
+                // Simple cost adjustment based on number of children
+                if (children > 2) {
+                    finalRate += (children - 2) * 0.10; // Extra $0.10 per km per additional child over 2
+                }
+
+                if (currencySelect.value === 'ETB') {
+                    finalRate *= ETB_RATE;
+                    rateSpan.textContent = `${finalRate.toFixed(2)} Br`;
+                } else {
+                    rateSpan.textContent = `${finalRate.toFixed(2)} $`;
+                }
+                
+                // Add nanny status to the display for clarity
+                const nannyText = nanny ? ` (Chaperone Fee Applied)` : '';
+                rateSpan.parentElement.innerHTML = `Base Rate: <span id="paymentRate">${rateSpan.textContent}</span> per km${nannyText}`;
+            }
+
+            // Initial display update
+            updateRateDisplay();
+
+            // Currency selection listener
+            currencySelect.addEventListener('change', updateRateDisplay);
+
+            // --- Rating Logic ---
+            const stars = document.querySelectorAll('.stars');
+            const ratingMessage = document.getElementById('ratingMessage');
+            
+            stars.forEach(star => {
+                star.addEventListener('click', function() {
+                    const rating = parseInt(this.getAttribute('data-value'));
+                    
+                    // Highlight stars up to the selected value
+                    stars.forEach(s => {
+                        if (parseInt(s.getAttribute('data-value')) <= rating) {
+                            s.classList.add('rated');
+                        } else {
+                            s.classList.remove('rated');
+                        }
+                    });
+                    
+                    ratingMessage.style.display = 'block';
+                    ratingMessage.innerHTML = `Thank you for your ${rating}-star rating! Your feedback helps keep FutureRide secure and professional.`;
+                });
+            });
+        });
+    </script>
+</body>
+</html>
